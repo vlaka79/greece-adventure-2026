@@ -1,7 +1,10 @@
 # Static site — serve real files. Do not fall back HTML onto media paths.
 # Do not add a splat redirect onto /index.html. That made Netlify serve HTML as the video and photos.
 
-/trips  /trips.html  200
+# Old adventures hub URLs now live on the unlisted friends-and-family path.
+/trips  /friends-and-family/  301
+/trips.html  /friends-and-family/  301
+/friends-and-family  /friends-and-family/  301
 
 # Greece used to live at the site root. These pages moved with the trip.
 /log.html    /trips/greece-2026/log.html    301
