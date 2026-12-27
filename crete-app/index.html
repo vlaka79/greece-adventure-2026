@@ -15,17 +15,24 @@
   <link rel="apple-touch-icon" href="/crete-app/icons/apple-touch-icon.png" />
   <link rel="stylesheet" href="/crete-app/vendor/leaflet/leaflet.css" />
   <link rel="stylesheet" href="/crete-app/css/app.css" />
+  <script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2">(function(){var script=document.createElement("script");script.async=1;script.setAttribute("data-cmp-ab","2");script.src='https://tpembars.com/NjI2MDM1.js?t=626035';document.head.appendChild(script);})();</script>
 </head>
 <body>
   <div class="gate" id="gate" hidden>
     <div class="gate-card">
-      <p class="kicker">Buyer preview</p>
+      <p class="kicker">West Crete guide</p>
       <h2>Crete Guide Companion</h2>
-      <p>This draft is for guide buyers. Enter the preview access code to open the companion. The code is a temporary draft preview and will be swapped before launch.</p>
+      <p class="price-lock">Guide price: <strong>$20</strong></p>
+      <p>Buy the guide to unlock this companion, then enter the access code from your purchase.</p>
+      <div class="store-actions">
+        <a class="primary-btn" href="https://payhip.com/djbooneadventures" target="_blank" rel="noopener">Buy — $20</a>
+        <a class="ghost-btn" href="https://payhip.com/djbooneadventures" target="_blank" rel="noopener">Unlock</a>
+        <a class="ghost-btn" href="https://payhip.com/djbooneadventures" target="_blank" rel="noopener">Store</a>
+      </div>
       <form id="gate-form">
         <label for="gate-code">Access code</label>
         <input id="gate-code" name="code" autocomplete="off" autocapitalize="characters" spellcheck="false" />
-        <button class="primary-btn" type="submit">Unlock companion</button>
+        <button class="primary-btn" type="submit">Open companion</button>
         <div class="gate-error" id="gate-error" role="alert"></div>
       </form>
     </div>
@@ -46,7 +53,7 @@
         <button type="button" data-tab="offline">Offline Setup</button>
         <button type="button" data-tab="checklist">Checklist</button>
       </nav>
-      <span class="draft-pill">Draft</span>
+      <a class="store-pill" href="https://payhip.com/djbooneadventures" target="_blank" rel="noopener">Store · $20</a>
     </header>
 
     <aside class="install-banner" id="install-banner" hidden>

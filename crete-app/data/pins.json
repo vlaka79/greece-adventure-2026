@@ -172,8 +172,8 @@
       "accuracy": "Viewpoint where the photo was taken"
     },
     {
-      "id": "our-chania-apartment-aug-25-30",
-      "name": "Our Chania apartment (Aug 25-30)",
+      "id": "chania-apartment-aug-25-30",
+      "name": "Chania apartment (Aug 25-30)",
       "layer": "chania",
       "layerLabel": "Chania",
       "lat": 35.5175,
@@ -198,8 +198,8 @@
       "accuracy": "OSM cafe point; village centre is ~90 m away (OSM node 2266521682)"
     },
     {
-      "id": "top-10-8-douliana-our-apokoronas-base",
-      "name": "Top 10 #8: Douliana (our Apokoronas base)",
+      "id": "top-10-8-douliana-apokoronas-base",
+      "name": "Top 10 #8: Douliana (Apokoronas base)",
       "layer": "apokoronas-villages",
       "layerLabel": "Apokoronas villages",
       "lat": 35.42725,

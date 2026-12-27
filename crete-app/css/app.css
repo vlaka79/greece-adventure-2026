@@ -75,6 +75,7 @@ a { color: var(--sea); }
   color: var(--muted);
 }
 
+.store-pill,
 .draft-pill {
   flex: none;
   border: 1px solid color-mix(in srgb, var(--terracotta) 35%, var(--line));
@@ -367,7 +368,16 @@ a { color: var(--sea); }
   color: var(--navy);
 }
 .gate-card p { margin: 0 0 14px; color: var(--muted); line-height: 1.45; }
+.price-lock { margin: 0 0 10px; color: var(--navy); font-size: 1.05rem; }
+.store-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 8px;
+  margin: 0 0 16px;
+}
+.store-actions a { text-align: center; }
 .gate-card form { display: grid; gap: 10px; }
+.store-pill { text-decoration: none; }
 .gate-card input {
   border: 1px solid var(--line);
   border-radius: 12px;

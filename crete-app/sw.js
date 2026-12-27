@@ -1,5 +1,5 @@
 /* Crete Guide Companion — scoped to /crete-app/ */
-var CACHE = "crete-app-v2";
+var CACHE = "crete-app-v3";
 var PRECACHE = [
   "/crete-app/",
   "/crete-app/index.html",
