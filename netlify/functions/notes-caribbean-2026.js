@@ -2,7 +2,8 @@ exports.handler = async function () {
   var headers = {
     "Content-Type": "application/json",
     "Access-Control-Allow-Origin": "*",
-    "Cache-Control": "no-store"
+    "Cache-Control": "no-store",
+    "X-Robots-Tag": "noindex, nofollow"
   };
 
   function ok(body) {

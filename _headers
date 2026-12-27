@@ -42,3 +42,51 @@
 /site.webmanifest
   Content-Type: application/manifest+json
   Cache-Control: public, max-age=3600
+
+/friends-and-family
+  X-Robots-Tag: noindex, nofollow
+
+/friends-and-family/
+  X-Robots-Tag: noindex, nofollow
+
+/friends-and-family/*
+  X-Robots-Tag: noindex, nofollow
+
+/trips
+  X-Robots-Tag: noindex, nofollow
+
+/trips.html
+  X-Robots-Tag: noindex, nofollow
+
+/trips/*
+  X-Robots-Tag: noindex, nofollow
+
+/trips.json
+  X-Robots-Tag: noindex, nofollow
+
+/guestbook.json
+  X-Robots-Tag: noindex, nofollow
+
+/guestbook-replies.json
+  X-Robots-Tag: noindex, nofollow
+
+/status.json
+  X-Robots-Tag: noindex, nofollow
+
+/log.json
+  X-Robots-Tag: noindex, nofollow
+
+/eats.json
+  X-Robots-Tag: noindex, nofollow
+
+/words.json
+  X-Robots-Tag: noindex, nofollow
+
+/itinerary.json
+  X-Robots-Tag: noindex, nofollow
+
+/route.json
+  X-Robots-Tag: noindex, nofollow
+
+/photos/*
+  X-Robots-Tag: noindex, nofollow
