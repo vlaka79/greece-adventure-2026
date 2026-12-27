@@ -36,7 +36,7 @@
     },
     {
       title: "Keep this pin list as backup",
-      body: "The Map & Pins tab keeps all 55 names, notes, and coordinates on the phone after the first online visit. Map tiles may go blank without signal; the list still works."
+      body: "The Map & Pins tab keeps all 49 names, notes, and coordinates on the phone after the first online visit. Map tiles may go blank without signal; the list still works."
     },
     {
       title: "Optional offline map app",
@@ -149,7 +149,7 @@
 
   function visitLabel(pin) {
     if (pin.visit === "earlier") return "Earlier visit";
-    if (pin.researchOnly) return "Research only";
+    if (pin.extra) return "";
     return "Visited";
   }
 
@@ -179,7 +179,7 @@
       list.innerHTML = pins.map(function (pin) {
         var badges = '<span class="badge layer">' + pin.layerLabel + "</span>";
         if (pin.top10) badges += '<span class="badge top10">Top 10</span>';
-        if (pin.researchOnly) badges += '<span class="badge research">Research only</span>';
+        if (pin.extra) { /* listed place: layer badge only */ }
         else if (pin.visit === "earlier") badges += '<span class="badge earlier">Earlier visit</span>';
         else badges += '<span class="badge visited">Visited</span>';
         return (
@@ -208,7 +208,7 @@
   }
 
   function markerClass(pin) {
-    if (pin.researchOnly) return "research";
+    if (pin.extra) return "extra";
     if (pin.visit === "earlier") return "earlier";
     return "visited";
   }
@@ -234,7 +234,7 @@
       var marker = L.marker([pin.lat, pin.lng], { icon: icon, title: pin.name }).addTo(state.map);
       marker.bindPopup(
         "<strong>" + escapeHtml(pin.name) + "</strong><br>" +
-        escapeHtml(visitLabel(pin)) + " · " + escapeHtml(pin.layerLabel)
+        (visitLabel(pin) ? escapeHtml(visitLabel(pin)) + " · " : "") + escapeHtml(pin.layerLabel)
       );
       marker.on("click", function () {
         var card = $("pin-" + pin.id);

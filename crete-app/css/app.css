@@ -173,7 +173,7 @@ a { color: var(--sea); }
   border: 2px solid #fff;
   box-shadow: 0 0 0 3px rgba(27, 54, 84, 0.18);
 }
-.pin-dot.research { background: var(--olive); }
+.pin-dot.extra { background: var(--olive); }
 .pin-dot.visited { background: var(--terracotta); }
 .pin-dot.earlier { background: var(--gold); }
 
@@ -206,7 +206,7 @@ a { color: var(--sea); }
   letter-spacing: 0.02em;
 }
 .badge.layer { background: #e7eef3; color: var(--navy); }
-.badge.research { background: #e7edd8; color: #3f4c28; }
+.badge.extra { background: #e7edd8; color: #3f4c28; }
 .badge.visited { background: #f8e4dc; color: var(--terracotta-dark); }
 .badge.earlier { background: #f6ead0; color: #7a5a1d; }
 .badge.top10 { background: #efe4d2; color: var(--navy); }
