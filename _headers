@@ -42,3 +42,20 @@
 /site.webmanifest
   Content-Type: application/manifest+json
   Cache-Control: public, max-age=3600
+
+/crete-app
+  X-Robots-Tag: noindex, nofollow
+
+/crete-app/
+  X-Robots-Tag: noindex, nofollow
+
+/crete-app/*
+  X-Robots-Tag: noindex, nofollow
+
+/crete-app/manifest.webmanifest
+  Content-Type: application/manifest+json
+  Cache-Control: public, max-age=3600
+
+/crete-app/sw.js
+  Cache-Control: no-cache
+  Service-Worker-Allowed: /crete-app/

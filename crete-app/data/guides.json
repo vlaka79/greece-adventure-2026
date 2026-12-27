@@ -1,0 +1,228 @@
+{
+  "guides": [
+    {
+      "id": "driving",
+      "title": "Driving Reality",
+      "kicker": "From Chapter 2",
+      "summary": "West Crete is spread out. Walk Chania; pick up a car when you leave town.",
+      "cards": [
+        {
+          "title": "30 km/h in town",
+          "body": "Since 1 January 2026, the default speed limit on built-up roads is 30 km/h. It stays 50 km/h on some wider or divided roads. Follow the posted signs. Drive on the right and overtake on the left."
+        },
+        {
+          "title": "VOAK hard shoulder",
+          "body": "On the north-coast VOAK, slower drivers often ease partly onto the wide hard shoulder so faster cars can pass. That is a local courtesy when it is clearly safe. The emergency lane is officially reserved for emergencies and broken-down vehicles. Never use the shoulder to overtake."
+        },
+        {
+          "title": "Roundabouts",
+          "body": "As of late 2026, cars entering a roundabout often have priority unless signs say otherwise — the opposite of much of Europe. Many newer roundabouts already give priority to circulating traffic. Slow down, read the signs, and give way if you are unsure."
+        },
+        {
+          "title": "Oncoming overtakes",
+          "body": "On winding roads, expect the occasional oncoming car to be overtaking toward the middle. Keep well to your right and do not hug the centre line. A flash of headlights from behind usually means “let me pass.” An oncoming flash is usually a warning."
+        },
+        {
+          "title": "Bypass and roadworks",
+          "body": "The upgraded Chania bypass, with two lanes each way, opened on 4 December 2026. Roadworks remain along the VOAK from Kissamos toward Agios Nikolaos, so expect work zones on the Chania–Rethymno road past Apokoronas."
+        },
+        {
+          "title": "Drink-driving and late nights",
+          "body": "The general alcohol limit is 0.50 g/l in blood, and 0.20 g/l for scooter or moped riders and for drivers licensed less than two years. If you have had raki or wine, hand over the keys or take a taxi. Avoid unfamiliar mountain roads after dark, and be extra careful very late at night."
+        },
+        {
+          "title": "Goats, dirt tracks, fuel",
+          "body": "Inland roads can be narrow, with goats or sheep on the asphalt. If the map sends you onto a dirt track, trust your eyes — rental insurance often excludes unpaved roads. Fill up before long mountain or west-coast drives."
+        }
+      ]
+    },
+    {
+      "id": "tavernas",
+      "title": "Tavernas & Dining",
+      "kicker": "From Chapter 5",
+      "summary": "The best meals are often in small village places. Order for the table and take your time.",
+      "cards": [
+        {
+          "title": "When people eat",
+          "body": "Locals often have lunch around 14:00–15:00 and dinner from about 21:00. Early evening tables are mostly visitors. In small village kitchens, going earlier is wise because daily pots can run out."
+        },
+        {
+          "title": "Share family-style",
+          "body": "Order a few dishes for the table rather than one plate each. Portions can be large. If you are unsure, ask whether a dish suits two, then add more."
+        },
+        {
+          "title": "Fish by the kilo",
+          "body": "Fish is often priced by the kilo. Point at the fish you want, ask the price per kilo, and ask them to weigh it in front of you. Asking is normal."
+        },
+        {
+          "title": "Bread and cover",
+          "body": "Bread often comes with a per-person charge. If you do not want it, decline it before you eat any. If something arrives that you did not order, assume it may be charged unless the waiter says it is on the house."
+        },
+        {
+          "title": "Raki and fruit",
+          "body": "At the end of a meal, raki (tsikoudia) often arrives with fruit or a small sweet. It is a gesture of hospitality. Accept graciously or decline politely — do not refuse abruptly. A free raki does not create an obligation to tip. If you are driving, declining is the right call."
+        },
+        {
+          "title": "Ask for the bill",
+          "body": "The bill usually comes only when you ask: “Ton logariasmó, parakaló.” Ask first if you need to split it. One person paying and settling up later is common."
+        },
+        {
+          "title": "Cards, receipts, cash tip",
+          "body": "Restaurants are expected to accept cards and give a fiscal receipt (“Apodixi, please”). Some small family tavernas still prefer cash, so carry some for villages. Tipping is appreciated, not required: locals often round up or leave a little."
+        },
+        {
+          "title": "Tourist-trap signs",
+          "body": "Common flags: a host stepping out to pull you in, laminated photo menus in many languages, and similar menus three doors apart. Better signs: a short or handwritten menu, and Greek spoken at more than one table."
+        },
+        {
+          "title": "No-menu kitchens",
+          "body": "Some village kafeneia have no printed menu. Ask “Ti échete símera?” — “What do you have today?” Kafeneio i Maza in Maza village is a no-menu place from an earlier visit, a few years ago. Call ahead; hours can vary."
+        }
+      ]
+    },
+    {
+      "id": "itineraries",
+      "title": "5-Day & 7-Day Couple Itineraries",
+      "kicker": "From Chapter 8",
+      "summary": "One main outing a day, plus a meal. Mornings and evenings out; shade at midday.",
+      "plans": [
+        {
+          "id": "five",
+          "title": "5-day plan: Chania and Apokoronas",
+          "days": [
+            {
+              "day": "Day 1",
+              "title": "Arrive in Chania",
+              "label": "Visited",
+              "body": "Settle in and walk to the Venetian harbour. Frappés at Neoria, then the harbour as it lights up. Dinner in the old town — Ta Kalamakia for souvlaki. No car needed."
+            },
+            {
+              "day": "Day 2",
+              "title": "Chania old town",
+              "label": "Visited",
+              "body": "Wander the lanes behind the harbour. On a Saturday, the Minoos Street market starts around 07:30. Lunch: gyros or souvlaki. Evening: a dinner like TAMAM. Optional boat morning to Agii Theodori."
+            },
+            {
+              "day": "Day 3",
+              "title": "Move to Apokoronas",
+              "label": "Visited",
+              "body": "Pick up the car and drive east to a village base. We stayed in Douliana. Afternoon: pool or shade. Evening: a village taverna such as Heliostasi on the Douliana square."
+            },
+            {
+              "day": "Day 4",
+              "title": "Almyrida and inland villages",
+              "label": "Visited",
+              "body": "Morning swim at Almyrida — check the pin is Almyrida in Apokoronas, not Almyros on the other side of the island. Lunch by the water. Afternoon: inland roads through Kokkino Chorio and Drapanos. Gavalochori is research only. Evening option: Kafeneio i Maza, an earlier visit a few years ago; call ahead."
+            },
+            {
+              "day": "Day 5",
+              "title": "Kefalas, Georgioupolis, and the hills",
+              "label": "Visited",
+              "body": "Morning rock swim at Kefalas. Lunch by the water in Georgioupolis. Afternoon: Alikampos and Vryses. Evening: a last village dinner, or back to Chania if you fly out the next day."
+            }
+          ]
+        },
+        {
+          "id": "seven",
+          "title": "7-day plan: add the southwest coast",
+          "days": [
+            {
+              "day": "Day 1",
+              "title": "Arrive in Chania",
+              "label": "Visited",
+              "body": "Same as Day 1 of the 5-day plan: harbour, old town, no car."
+            },
+            {
+              "day": "Day 2",
+              "title": "Chania and a boat morning",
+              "label": "Visited",
+              "body": "Morning boat to Agii Theodori. Afternoon rest. Evening old-town dinner and the harbour at night."
+            },
+            {
+              "day": "Day 3",
+              "title": "Drive to Paleochora",
+              "label": "Visited",
+              "body": "Pick up the car. Drive west through Kissamos, then south over the mountains. Lunch in Kandanos — spicy meatballs at I Platia. Evening stroll and dinner in Paleochora. The mountain road is winding; leave time."
+            },
+            {
+              "day": "Day 4",
+              "title": "Elafonissi and Gialiskari",
+              "label": "Visited",
+              "body": "Elafonissi early, then quieter Gialiskari in the afternoon. Evening back in Paleochora. Check current Elafonissi access and parking rules before you go."
+            },
+            {
+              "day": "Day 5",
+              "title": "North to Apokoronas",
+              "label": "Visited",
+              "body": "Drive north through Selino. Optional stop at Manousakis Winery in Vatolakkos — book ahead and check hours. Arrive at your village base for dinner."
+            },
+            {
+              "day": "Day 6",
+              "title": "Almyrida and inland villages",
+              "label": "Visited",
+              "body": "Same shape as Day 4 of the 5-day plan. Evening option: Kafeneio i Maza from an earlier visit; call ahead."
+            },
+            {
+              "day": "Day 7",
+              "title": "Kefalas, Georgioupolis, and the hills",
+              "label": "Visited",
+              "body": "Same shape as Day 5 of the 5-day plan. If you are heading east or to the airport, plan the drive."
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "Research-only swaps: Akrotiri monasteries and beaches, Balos or Falassarna, or a points hotel near Chania. We did not visit those in 2026.",
+        "With only three days, spend one or two in Chania and one or two based in Apokoronas. Skip the southwest unless beaches are the priority."
+      ]
+    },
+    {
+      "id": "practical",
+      "title": "Practical & Phrases",
+      "kicker": "From Chapter 9",
+      "summary": "Season, money, a few Greek words, water, and the number to call in an emergency.",
+      "cards": [
+        {
+          "title": "When to go",
+          "body": "Local guides often name mid-April through early June, and September through mid-October. September has a warm sea and thinner crowds after August. We were there from late August to early September 2026; early September was hot, so we used mornings and evenings and rested at midday."
+        },
+        {
+          "title": "Money",
+          "body": "Greece uses the euro. Cards work in most tourist places. In small villages, mountain areas, and the south coast, carry cash. ATMs are common in towns, not in every village."
+        },
+        {
+          "title": "Tipping",
+          "body": "Tipping is appreciated, not expected. Locals usually round up or leave a few euros. Some visitors leave 5–10 percent. A free raki or dessert does not mean you must tip."
+        },
+        {
+          "title": "Emergency",
+          "body": "The emergency number across Greece is 112. Slow down on mountain roads and in villages, and watch for goats. Phone signal can drop in the mountains — download offline maps, and tell your host where you are headed on long drives."
+        },
+        {
+          "title": "Water and heat",
+          "body": "Bottled water is cheap and easy to find; ask your host about village tap water, especially from rooftop tanks. Carry water in the car and at the beach. Swim in the morning, get off the sand in the early afternoon, cover up, and use sunscreen."
+        },
+        {
+          "title": "Safety notes",
+          "body": "Look carefully before you cross: drivers may not stop at zebra crossings unless there is a light. Wind can change sea conditions quickly — choose a sheltered bay on windy days. Bring medicines in original packaging and consider travel insurance."
+        },
+        {
+          "title": "Manners",
+          "body": "A kaliméra or kalispéra when you walk in goes a long way. Meals are slow. In churches and chapels, cover shoulders and knees. If you block a village lane, leave a phone number on the dashboard."
+        }
+      ],
+      "phrases": [
+        { "greek": "Καλημέρα", "latin": "kaliméra", "en": "Good morning" },
+        { "greek": "Καλησπέρα", "latin": "kalispéra", "en": "Good evening" },
+        { "greek": "Καληνύχτα", "latin": "kaliníchta", "en": "Good night" },
+        { "greek": "Παρακαλώ", "latin": "parakaló", "en": "Please / you’re welcome" },
+        { "greek": "Ευχαριστώ", "latin": "efcharistó", "en": "Thank you" },
+        { "greek": "Γεια μας", "latin": "yia mas", "en": "Cheers, to our health" },
+        { "greek": "Τι έχετε σήμερα;", "latin": "ti échete símera?", "en": "What do you have today?" },
+        { "greek": "Ένα τραπέζι για δύο, παρακαλώ", "latin": "éna trapézi gia dýo, parakaló", "en": "A table for two, please" },
+        { "greek": "Τον λογαριασμό, παρακαλώ", "latin": "ton logariasmó, parakaló", "en": "The bill, please" },
+        { "greek": "Καλή όρεξη", "latin": "kalí órexi", "en": "Enjoy your meal" }
+      ]
+    }
+  ]
+}
