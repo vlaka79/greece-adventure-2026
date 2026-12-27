@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Crete Guide Companion">
+  <rect x="8" y="8" width="112" height="112" rx="28" fill="#1b3654"/>
+  <circle cx="90" cy="38" r="11" fill="#d4a056"/>
+  <path d="M16 100 L44 64 L66 90 L90 58 L114 100 Z" fill="#5d6b3c"/>
+  <rect x="16" y="97" width="96" height="13" fill="#2e6f8a"/>
+  <circle cx="48" cy="50" r="14" fill="#c45c3e"/>
+  <path d="M38 55 L58 55 L48 76 Z" fill="#c45c3e"/>
+  <circle cx="48" cy="50" r="5.5" fill="#f7f0e4"/>
+</svg>

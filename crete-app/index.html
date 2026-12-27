@@ -2,49 +2,121 @@
 <html lang="en">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Crete companion app · DJ Boone Adventures</title>
-  <meta name="description" content="Companion app for the west Crete guide. The full guide is $20 on Payhip." />
-  <link rel="canonical" href="https://djbooneadventures.com/crete-app/" />
-  <meta name="theme-color" content="#f6f0e6" />
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Source+Sans+3:wght@400;600;700&display=swap" />
-  <link rel="stylesheet" href="/guide-assets/guide.css" />
-  <script src="/ga.js"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#c45c3e" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Crete Guide" />
+  <meta name="description" content="Draft west Crete companion: map pins, quick guides, offline setup, and a pre-trip checklist." />
+  <title>Crete Guide Companion</title>
+  <link rel="manifest" href="/crete-app/manifest.webmanifest" />
+  <link rel="icon" href="/crete-app/icons/icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/crete-app/icons/apple-touch-icon.png" />
+  <link rel="stylesheet" href="/crete-app/vendor/leaflet/leaflet.css" />
+  <link rel="stylesheet" href="/crete-app/css/app.css" />
   <script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2">(function(){var script=document.createElement("script");script.async=1;script.setAttribute("data-cmp-ab","2");script.src='https://tpembars.com/NjI2MDM1.js?t=626035';document.head.appendChild(script);})();</script>
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="wrap nav">
-      <a class="brand" href="/">DJ Boone Adventures<span>Crete guide</span></a>
-      <nav aria-label="Primary">
-        <ul class="nav-links" id="nav-links">
-          <li><a href="/">Guide home</a></li>
-          <li><a href="https://payhip.com/djbooneadventures">Buy the guide — $20</a></li>
-        </ul>
+  <div class="gate" id="gate" hidden>
+    <div class="gate-card">
+      <p class="kicker">West Crete guide</p>
+      <h2>Crete Guide Companion</h2>
+      <p class="price-lock">Guide price: <strong>$20</strong></p>
+      <p>Buy the guide to unlock this companion, then enter the access code from your purchase.</p>
+      <div class="store-actions">
+        <a class="primary-btn" href="https://payhip.com/djbooneadventures" target="_blank" rel="noopener">Buy — $20</a>
+        <a class="ghost-btn" href="https://payhip.com/djbooneadventures" target="_blank" rel="noopener">Unlock</a>
+        <a class="ghost-btn" href="https://payhip.com/djbooneadventures" target="_blank" rel="noopener">Store</a>
+      </div>
+      <form id="gate-form">
+        <label for="gate-code">Access code</label>
+        <input id="gate-code" name="code" autocomplete="off" autocapitalize="characters" spellcheck="false" />
+        <button class="primary-btn" type="submit">Open companion</button>
+        <div class="gate-error" id="gate-error" role="alert"></div>
+      </form>
+    </div>
+  </div>
+
+  <div class="app-shell" id="app" hidden>
+    <header class="topbar">
+      <div class="brand">
+        <img src="/crete-app/icons/icon.svg" alt="" width="36" height="36" />
+        <div>
+          <h1>Crete Guide Companion</h1>
+          <p>West Crete · offline-ready draft</p>
+        </div>
+      </div>
+      <nav class="desktop-nav" aria-label="Primary">
+        <button type="button" data-tab="map">Map &amp; Pins</button>
+        <button type="button" data-tab="guides">Quick Guides</button>
+        <button type="button" data-tab="offline">Offline Setup</button>
+        <button type="button" data-tab="checklist">Checklist</button>
       </nav>
-    </div>
-  </header>
-  <main id="main" class="wrap" style="padding: 2.4rem 0 3rem;">
-    <p class="kicker">Companion app</p>
-    <h1>Crete companion app</h1>
-    <p class="lede">This page is the home for the west Crete companion app. Use it with the full guide: PDF, Google My Maps pins, and the $20 guide on Payhip.</p>
-    <p style="margin-top:1.2rem;">
-      <a class="btn btn-primary" href="https://payhip.com/djbooneadventures">Buy the guide — $20</a>
-      <a class="btn btn-ghost" href="/">Back to the guide</a>
-    </p>
-    <figure style="margin:1.6rem 0 0;">
-      <img src="/guide-assets/photos/crete-drive-coast-road.jpg" alt="A quiet coast road above the sea in west Crete." width="1200" height="900" style="border-radius:1.2rem; width:100%; max-height:420px; object-fit:cover;" />
-    </figure>
-  </main>
-  <footer class="site-footer">
-    <div class="wrap footer-row">
-      <p>© 2026 DJ Boone Adventures</p>
-      <p><a href="/">Crete guide</a> · <a href="https://payhip.com/djbooneadventures">Payhip store</a></p>
-    </div>
-  </footer>
+      <a class="store-pill" href="https://payhip.com/djbooneadventures" target="_blank" rel="noopener">Store · $20</a>
+    </header>
+
+    <aside class="install-banner" id="install-banner" hidden>
+      <div>
+        <p><strong>Add to Home Screen.</strong> <span id="install-copy"></span></p>
+      </div>
+      <button class="icon-btn" type="button" id="install-dismiss" aria-label="Dismiss install help">×</button>
+    </aside>
+
+    <main>
+      <section class="panel" id="panel-map" data-panel="map">
+        <h2>Map &amp; Pins</h2>
+        <p class="lede">55 pins across six layers. Search and filter work offline. Photo pins mark where we stood, not always the entrance or car park.</p>
+        <div class="offline-note" id="offline-note" hidden>
+          <p><strong>You’re offline.</strong> Map tiles need a connection, but the full pin list, notes, and coordinates still work. Use Google Maps or Apple Maps once you have signal, or open a downloaded offline area.</p>
+        </div>
+        <div class="search-row">
+          <input id="pin-search" type="search" placeholder="Search pins, places, or notes" autocomplete="off" />
+        </div>
+        <div class="chip-row" id="layer-chips" aria-label="Filter by layer"></div>
+        <div class="map-layout">
+          <div class="map-wrap">
+            <div id="map" role="application" aria-label="West Crete pin map"></div>
+          </div>
+          <div class="pin-list" id="pin-list"></div>
+        </div>
+      </section>
+
+      <section class="panel" id="panel-guides" data-panel="guides" hidden>
+        <h2>Quick Guides</h2>
+        <p class="lede">Scannable cards distilled from the west Crete guide. Research-only ideas are labeled as such.</p>
+        <div class="guide-layout">
+          <div class="guide-nav" id="guide-nav"></div>
+          <div id="guide-body"></div>
+        </div>
+      </section>
+
+      <section class="panel" id="panel-offline" data-panel="offline" hidden>
+        <h2>Offline Setup</h2>
+        <p class="lede">Do this on Wi-Fi before you leave. This companion can keep pins and guides on your phone; driving directions still need a downloaded map.</p>
+        <div class="steps" id="offline-steps"></div>
+      </section>
+
+      <section class="panel" id="panel-checklist" data-panel="checklist" hidden>
+        <h2>Checklist</h2>
+        <p class="lede">Pre-trip and driving checks, saved on this device.</p>
+        <div class="check-toolbar">
+          <span id="check-progress">0 of 0 done</span>
+          <button class="ghost-btn" type="button" id="check-reset">Reset</button>
+        </div>
+        <div class="check-list" id="check-list"></div>
+      </section>
+    </main>
+  </div>
+
+  <nav class="tabbar" id="tabbar" aria-label="Primary" hidden>
+    <button type="button" data-tab="map">Map &amp; Pins</button>
+    <button type="button" data-tab="guides">Quick Guides</button>
+    <button type="button" data-tab="offline">Offline Setup</button>
+    <button type="button" data-tab="checklist">Checklist</button>
+  </nav>
+
+  <script src="/crete-app/vendor/leaflet/leaflet.js"></script>
+  <script src="/crete-app/js/app.js"></script>
 </body>
 </html>

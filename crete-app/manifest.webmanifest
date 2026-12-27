@@ -1,0 +1,32 @@
+{
+  "name": "Crete Guide Companion",
+  "short_name": "Crete Guide",
+  "description": "Offline-ready west Crete companion: map pins, quick guides, and a pre-trip checklist.",
+  "start_url": "/crete-app/",
+  "scope": "/crete-app/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f7f0e4",
+  "theme_color": "#c45c3e",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "/crete-app/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/crete-app/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/crete-app/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
