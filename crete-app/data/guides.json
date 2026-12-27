@@ -4,11 +4,11 @@
       "id": "driving",
       "title": "Driving Reality",
       "kicker": "From Chapter 2",
-      "summary": "West Crete is spread out. Walk Chania; pick up a car when you leave town.",
+      "summary": "Crete is spread out, from Chania in the west to Elounda and the south coast in the east. Walk the old towns; use a car for the drives between bases.",
       "cards": [
         {
           "title": "30 km/h in town",
-          "body": "Since 1 January 2026, the default speed limit on built-up roads is 30 km/h. It stays 50 km/h on some wider or divided roads. Follow the posted signs. Drive on the right and overtake on the left."
+          "body": "The default speed limit on built-up roads is 30 km/h. It stays 50 km/h on some wider or divided roads. Follow the posted signs. Drive on the right and overtake on the left."
         },
         {
           "title": "VOAK hard shoulder",
@@ -16,7 +16,7 @@
         },
         {
           "title": "Roundabouts",
-          "body": "As of late 2026, cars entering a roundabout often have priority unless signs say otherwise — the opposite of much of Europe. Many newer roundabouts already give priority to circulating traffic. Slow down, read the signs, and give way if you are unsure."
+          "body": "At many roundabouts, cars entering often have priority unless signs say otherwise — the opposite of much of Europe. Many newer roundabouts already give priority to circulating traffic. Slow down, read the signs, and give way if you are unsure."
         },
         {
           "title": "Oncoming overtakes",
@@ -24,7 +24,7 @@
         },
         {
           "title": "Bypass and roadworks",
-          "body": "The upgraded Chania bypass, with two lanes each way, opened on 4 December 2026. Roadworks remain along the VOAK from Kissamos toward Agios Nikolaos, so expect work zones on the Chania–Rethymno road past Apokoronas."
+          "body": "The upgraded Chania bypass now has two lanes each way. Roadworks remain along the VOAK from Kissamos toward Agios Nikolaos, so expect work zones on the Chania–Rethymno road past Apokoronas and leave buffer time on long cross-island drives."
         },
         {
           "title": "Drink-driving and late nights",
@@ -32,15 +32,19 @@
         },
         {
           "title": "Goats, dirt tracks, fuel",
-          "body": "Inland roads can be narrow, with goats or sheep on the asphalt. If the map sends you onto a dirt track, trust your eyes — rental insurance often excludes unpaved roads. Fill up before long mountain or west-coast drives."
+          "body": "Inland roads can be narrow, with goats or sheep on the asphalt. If the map sends you onto a dirt track, trust your eyes — rental insurance often excludes unpaved roads. Fill up before long mountain drives, the west coast, or the south-coast road."
+        },
+        {
+          "title": "Open-jaw flights",
+          "body": "Flying into Chania (CHQ) and out of Heraklion (HER), or catching the Heraklion ferry, saves a long backtrack across the island on a 7- or 10-day trip."
         }
       ]
     },
     {
       "id": "tavernas",
       "title": "Tavernas & Dining",
-      "kicker": "From Chapter 5",
-      "summary": "The best meals are often in small village places. Order for the table and take your time.",
+      "kicker": "From Chapter 4",
+      "summary": "The best meals across Crete are often in small village places. Order for the table and take your time.",
       "cards": [
         {
           "title": "When people eat",
@@ -76,15 +80,15 @@
         },
         {
           "title": "No-menu kitchens",
-          "body": "Some village kafeneia have no printed menu. Ask “Ti échete símera?” — “What do you have today?” Kafeneio i Maza in Maza village is a no-menu place from an earlier visit, a few years ago. Call ahead; hours can vary."
+          "body": "Some village kafeneia have no printed menu. Ask “Ti échete símera?” — “What do you have today?” Kafeneio i Maza in Maza village, Apokoronas, is a no-menu place. Call ahead; hours can vary."
         }
       ]
     },
     {
       "id": "itineraries",
-      "title": "5-Day & 7-Day Couple Itineraries",
-      "kicker": "From Chapter 8",
-      "summary": "One main outing a day, plus a meal. Mornings and evenings out; shade at midday.",
+      "title": "5-Day, 7-Day & 10-Day Couple Itineraries",
+      "kicker": "From Chapter 9",
+      "summary": "One main outing a day, plus a meal. Mornings and evenings out; shade at midday. Three plans, from west Crete to the full island.",
       "plans": [
         {
           "id": "five",
@@ -93,93 +97,136 @@
             {
               "day": "Day 1",
               "title": "Arrive in Chania",
-              "label": "Visited",
+              "label": "Plan",
               "body": "Settle in and walk to the Venetian harbour. Frappés at Neoria, then the harbour as it lights up. Dinner in the old town — Ta Kalamakia for souvlaki. No car needed."
             },
             {
               "day": "Day 2",
               "title": "Chania old town",
-              "label": "Visited",
+              "label": "Plan",
               "body": "Wander the lanes behind the harbour. On a Saturday, the Minoos Street market starts around 07:30. Lunch: gyros or souvlaki. Evening: a dinner like TAMAM. Optional boat morning to Agii Theodori."
             },
             {
               "day": "Day 3",
               "title": "Move to Apokoronas",
-              "label": "Visited",
-              "body": "Pick up the car and drive east to a village base. We stayed in Douliana. Afternoon: pool or shade. Evening: a village taverna such as Heliostasi on the Douliana square."
+              "label": "Plan",
+              "body": "Pick up the car and drive east to a village base such as Douliana. Afternoon: pool or shade. Evening: a village taverna such as Heliostasi on the Douliana square."
             },
             {
               "day": "Day 4",
               "title": "Almyrida and inland villages",
-              "label": "Visited",
-              "body": "Morning swim at Almyrida — check the pin is Almyrida in Apokoronas, not Almyros on the other side of the island. Lunch by the water. Afternoon: inland roads through Kokkino Chorio and Drapanos. Evening option: Kafeneio i Maza, an earlier visit a few years ago; call ahead."
+              "label": "Plan",
+              "body": "Morning swim at Almyrida, with lunch at Tsunami — check the pin is Almyrida in Apokoronas, not Almyros on the other side of the island. Afternoon: inland roads through Kokkino Chorio and Drapanos, or Gavalochori. Early-evening dinner at Kafeneio i Maza; call ahead."
             },
             {
               "day": "Day 5",
               "title": "Kefalas, Georgioupolis, and the hills",
-              "label": "Visited",
-              "body": "Morning rock swim at Kefalas. Lunch by the water in Georgioupolis. Afternoon: Alikampos and Vryses. Evening: a last village dinner, or back to Chania if you fly out the next day."
+              "label": "Plan",
+              "body": "Morning rock swim below Kefalas. Waterfront lunch in Georgioupolis at Arkadi Fish Taverna. Afternoon among the vines at Dourakis Winery in Alikampos, then finish by the river in Vryses."
             }
           ]
         },
         {
           "id": "seven",
-          "title": "7-day plan: add the southwest coast",
+          "title": "7-day plan: West Crete, Rethymno & Heraklion",
           "days": [
             {
-              "day": "Day 1",
-              "title": "Arrive in Chania",
-              "label": "Visited",
-              "body": "Same as Day 1 of the 5-day plan: harbour, old town, no car."
-            },
-            {
-              "day": "Day 2",
-              "title": "Chania and a boat morning",
-              "label": "Visited",
-              "body": "Morning boat to Agii Theodori. Afternoon rest. Evening old-town dinner and the harbour at night."
+              "day": "Days 1–2",
+              "title": "Chania",
+              "label": "Plan",
+              "body": "Venetian harbour, old town food stops, and an Agii Theodori boat morning, or the Akrotiri monasteries and Marathi beach."
             },
             {
               "day": "Day 3",
-              "title": "Drive to Paleochora",
-              "label": "Visited",
-              "body": "Pick up the car. Drive west through Kissamos, then south over the mountains. Lunch in Kandanos — spicy meatballs at I Platia. Evening stroll and dinner in Paleochora. The mountain road is winding; leave time."
+              "title": "Southwest to Paleochora",
+              "label": "Plan",
+              "body": "Pick up the car. Mountain drive via Kandanos, with spicy meatballs at I Platia. Evening at Romeiko Wine & Deli."
             },
             {
               "day": "Day 4",
-              "title": "Elafonissi and Gialiskari",
-              "label": "Visited",
-              "body": "Elafonissi early, then quieter Gialiskari in the afternoon. Evening back in Paleochora. Check current Elafonissi access and parking rules before you go."
+              "title": "Elafonissi & Gialiskari",
+              "label": "Plan",
+              "body": "Early swim at Elafonissi, checking the latest timed-booking rules first. Quiet afternoon at Gialiskari. Drinks at Livikon and dinner at Caravella."
             },
             {
               "day": "Day 5",
               "title": "North to Apokoronas",
-              "label": "Visited",
-              "body": "Drive north through Selino. Optional stop at Manousakis Winery in Vatolakkos — book ahead and check hours. Arrive at your village base for dinner."
+              "label": "Plan",
+              "body": "Drive north via Selino, with a booked tour and tasting at Manousakis Winery in Vatolakkos. Settle into Douliana for dinner at Heliostasi."
             },
             {
               "day": "Day 6",
-              "title": "Almyrida and inland villages",
-              "label": "Visited",
-              "body": "Same shape as Day 4 of the 5-day plan. Evening option: Kafeneio i Maza from an earlier visit; call ahead."
+              "title": "Apokoronas & Rethymno",
+              "label": "Plan",
+              "body": "Morning swim at Almyrida or Kefalas. Afternoon in Rethymno Old Town and the Fortezza, or a stop at Armeni Necropolis. Continue to Heraklion and drop the car."
             },
             {
               "day": "Day 7",
-              "title": "Kefalas, Georgioupolis, and the hills",
-              "label": "Visited",
-              "body": "Same shape as Day 5 of the 5-day plan. If you are heading east or to the airport, plan the drive."
+              "title": "Knossos & Heraklion",
+              "label": "Plan",
+              "body": "Early timed slot at the Palace of Knossos, mid-morning bougatsa at Kirkór, the Heraklion Archaeological Museum, Koules Fortress, and dinner at Peskesi."
+            }
+          ]
+        },
+        {
+          "id": "ten",
+          "title": "10-day plan: Full island west-to-east loop",
+          "days": [
+            {
+              "day": "Days 1–2",
+              "title": "Chania",
+              "label": "Plan",
+              "body": "Harbour, old town, Saturday market, and an Agii Theodori boat morning."
+            },
+            {
+              "day": "Days 3–4",
+              "title": "Paleochora & the southwest",
+              "label": "Plan",
+              "body": "Kandanos lunch, Elafonissi and Gialiskari, and sunset drinks by the bay."
+            },
+            {
+              "day": "Days 5–6",
+              "title": "Apokoronas, based in Douliana",
+              "label": "Plan",
+              "body": "Manousakis Winery on the way north; Almyrida, Kokkino Chorio, the Kefalas rock swim, Georgioupolis lunch, Dourakis Winery in Alikampos, and Kafeneio i Maza."
+            },
+            {
+              "day": "Day 7",
+              "title": "Rethymno & the drive east",
+              "label": "Plan",
+              "body": "Morning at Rethymno’s Fortezza and Old Town, or Armeni Necropolis plus the south-coast drive via Myrtos and Ierapetra. Arrive in Elounda for dinner at Rakomelo."
+            },
+            {
+              "day": "Day 8",
+              "title": "Spinalonga, Plaka & Elounda",
+              "label": "Plan",
+              "body": "Morning boat to Spinalonga, waterfront lunch and a swim in Plaka at Taverna Giorgos Giavannis, and dinner at Magali Cretan Cooking."
+            },
+            {
+              "day": "Day 9",
+              "title": "Agios Nikolaos to Heraklion",
+              "label": "Plan",
+              "body": "Morning coffee by Lake Voulismeni and the Agios Nikolaos windmills, optional stop at the Malia ruins, then Heraklion. Drop the car, walk to Koules, and dine at Hovoli or Peskesi."
+            },
+            {
+              "day": "Day 10",
+              "title": "Knossos & Heraklion Museum",
+              "label": "Plan",
+              "body": "Early Knossos slot, Kirkór bougatsa, the Heraklion Archaeological Museum, and a relaxed afternoon before your flight or ferry."
             }
           ]
         }
       ],
       "notes": [
-        "Other ideas for a free day: the Akrotiri monasteries and beaches, or Balos or Falassarna.",
-        "With only three days, spend one or two in Chania and one or two based in Apokoronas. Skip the southwest unless beaches are the priority."
+        "Flying into Chania and out of Heraklion saves a long backtrack on the 7- and 10-day plans.",
+        "Other ideas for a free day: the Akrotiri monasteries and beaches, Balos or Falassarna, or a central Crete wine day at Lyrarakis, Domaine Paterianakis, or Douloufakis.",
+        "With only three days, spend one or two in Chania and one or two based in Apokoronas."
       ]
     },
     {
       "id": "practical",
       "title": "Practical & Phrases",
-      "kicker": "From Chapter 9",
+      "kicker": "From Chapter 10",
       "summary": "Season, money, a few Greek words, water, and the number to call in an emergency.",
       "cards": [
         {
@@ -212,16 +259,56 @@
         }
       ],
       "phrases": [
-        { "greek": "Καλημέρα", "latin": "kaliméra", "en": "Good morning" },
-        { "greek": "Καλησπέρα", "latin": "kalispéra", "en": "Good evening" },
-        { "greek": "Καληνύχτα", "latin": "kaliníchta", "en": "Good night" },
-        { "greek": "Παρακαλώ", "latin": "parakaló", "en": "Please / you’re welcome" },
-        { "greek": "Ευχαριστώ", "latin": "efcharistó", "en": "Thank you" },
-        { "greek": "Γεια μας", "latin": "yia mas", "en": "Cheers, to our health" },
-        { "greek": "Τι έχετε σήμερα;", "latin": "ti échete símera?", "en": "What do you have today?" },
-        { "greek": "Ένα τραπέζι για δύο, παρακαλώ", "latin": "éna trapézi gia dýo, parakaló", "en": "A table for two, please" },
-        { "greek": "Τον λογαριασμό, παρακαλώ", "latin": "ton logariasmó, parakaló", "en": "The bill, please" },
-        { "greek": "Καλή όρεξη", "latin": "kalí órexi", "en": "Enjoy your meal" }
+        {
+          "greek": "Καλημέρα",
+          "latin": "kaliméra",
+          "en": "Good morning"
+        },
+        {
+          "greek": "Καλησπέρα",
+          "latin": "kalispéra",
+          "en": "Good evening"
+        },
+        {
+          "greek": "Καληνύχτα",
+          "latin": "kaliníchta",
+          "en": "Good night"
+        },
+        {
+          "greek": "Παρακαλώ",
+          "latin": "parakaló",
+          "en": "Please / you’re welcome"
+        },
+        {
+          "greek": "Ευχαριστώ",
+          "latin": "efcharistó",
+          "en": "Thank you"
+        },
+        {
+          "greek": "Γεια μας",
+          "latin": "yia mas",
+          "en": "Cheers, to our health"
+        },
+        {
+          "greek": "Τι έχετε σήμερα;",
+          "latin": "ti échete símera?",
+          "en": "What do you have today?"
+        },
+        {
+          "greek": "Ένα τραπέζι για δύο, παρακαλώ",
+          "latin": "éna trapézi gia dýo, parakaló",
+          "en": "A table for two, please"
+        },
+        {
+          "greek": "Τον λογαριασμό, παρακαλώ",
+          "latin": "ton logariasmó, parakaló",
+          "en": "The bill, please"
+        },
+        {
+          "greek": "Καλή όρεξη",
+          "latin": "kalí órexi",
+          "en": "Enjoy your meal"
+        }
       ]
     }
   ]

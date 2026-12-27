@@ -9,7 +9,7 @@
 
   var CHECKLIST = [
     { id: "idp", label: "Carry your driving licence, and an International Driving Permit if your rental company asks for one." },
-    { id: "offline-maps", label: "Download a Google Maps offline area for west Crete while still on Wi-Fi." },
+    { id: "offline-maps", label: "Download Google Maps offline areas for west, central, and east Crete while still on Wi-Fi." },
     { id: "companion", label: "Open this companion once online so it can save for offline reading." },
     { id: "car-photos", label: "Photograph the rental car at pickup, including existing marks." },
     { id: "auto-manual", label: "Confirm whether the booking is automatic or manual." },
@@ -28,7 +28,7 @@
     },
     {
       title: "Download a Google Maps offline area",
-      body: "In the Google Maps app, tap your profile picture, then Offline maps, then Select your own map. Frame west Crete so it covers Chania, Akrotiri, Apokoronas, the southwest coast, and Elafonissi, then tap Download. Do this on Wi-Fi. This saves the base map and driving directions, not our custom pin notes."
+      body: "In the Google Maps app, tap your profile picture, then Offline maps, then Select your own map. Frame Crete — you can save west Crete and central/east Crete as two rectangles — so it covers Chania, Apokoronas, the southwest coast, Rethymno, Heraklion, Knossos, Elounda, and the south coast, then tap Download. Do this on Wi-Fi. This saves the base map and driving directions, not our custom pin notes."
     },
     {
       title: "Star the places you care about",
@@ -36,11 +36,11 @@
     },
     {
       title: "Keep this pin list as backup",
-      body: "The Map & Pins tab keeps all 49 names, notes, and coordinates on the phone after the first online visit. Map tiles may go blank without signal; the list still works."
+      body: "The Map & Pins tab keeps all 74 names, notes, and coordinates on the phone after the first online visit. Map tiles may go blank without signal; the list still works."
     },
     {
       title: "Optional offline map app",
-      body: "If you later receive a KML of the pins, you can open it in an offline map app such as Organic Maps or Maps.me. Until then, use this companion’s pin list plus a downloaded Google Maps area."
+      body: "You can also open the KML file included with your guide bundle in an offline map app such as Organic Maps or Maps.me. Otherwise, use this companion’s pin list plus a downloaded Google Maps area."
     },
     {
       title: "Check before you drive",

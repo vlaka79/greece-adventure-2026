@@ -1,5 +1,5 @@
 /* Crete Guide Companion — scoped to /crete-app/ */
-var CACHE = "crete-app-v4";
+var CACHE = "crete-app-v5";
 var PRECACHE = [
   "/crete-app/",
   "/crete-app/index.html",
@@ -18,7 +18,39 @@ var PRECACHE = [
   "/crete-app/icons/icon.svg",
   "/crete-app/icons/icon-192.png",
   "/crete-app/icons/icon-512.png",
-  "/crete-app/icons/apple-touch-icon.png"
+  "/crete-app/icons/apple-touch-icon.png",
+  "/crete-app/photos/crete-agios-nikolaos-windmill.jpg",
+  "/crete-app/photos/crete-beach-loungers.jpg",
+  "/crete-app/photos/crete-clear-water-rocks.jpg",
+  "/crete-app/photos/crete-coast-from-above.jpg",
+  "/crete-app/photos/crete-coast-road-overlook.jpg",
+  "/crete-app/photos/crete-coastal-town-view.jpg",
+  "/crete-app/photos/crete-dourakis-winery-courtyard.jpg",
+  "/crete-app/photos/crete-elounda-mirabello-bay.jpg",
+  "/crete-app/photos/crete-green-hills.jpg",
+  "/crete-app/photos/crete-grilled-fish-and-chips.jpg",
+  "/crete-app/photos/crete-grilled-fish-plate.jpg",
+  "/crete-app/photos/crete-harbour-aerial.jpg",
+  "/crete-app/photos/crete-heraklion-harbour.jpg",
+  "/crete-app/photos/crete-hills-to-the-sea.jpg",
+  "/crete-app/photos/crete-knossos-ruins.jpg",
+  "/crete-app/photos/crete-lake-voulismeni.jpg",
+  "/crete-app/photos/crete-lone-tree-coast.jpg",
+  "/crete-app/photos/crete-old-stone-street.jpg",
+  "/crete-app/photos/crete-olive-groves-hills.jpg",
+  "/crete-app/photos/crete-pebble-cove.jpg",
+  "/crete-app/photos/crete-rethymno-fortezza.jpg",
+  "/crete-app/photos/crete-rocky-shore.jpg",
+  "/crete-app/photos/crete-spinalonga-bay.jpg",
+  "/crete-app/photos/crete-spinalonga-from-the-water.jpg",
+  "/crete-app/photos/crete-spinalonga-walls.jpg",
+  "/crete-app/photos/crete-stone-arch-passage.jpg",
+  "/crete-app/photos/crete-stone-archway.jpg",
+  "/crete-app/photos/crete-stone-vaulted-room.jpg",
+  "/crete-app/photos/crete-taverna-skillet.jpg",
+  "/crete-app/photos/crete-village-bell-tower.jpg",
+  "/crete-app/photos/crete-village-square-anchors.jpg",
+  "/crete-app/photos/crete-window-to-the-sea.jpg"
 ];
 
 self.addEventListener("install", function (event) {

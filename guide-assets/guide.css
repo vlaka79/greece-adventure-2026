@@ -314,7 +314,7 @@ section { padding: 2.4rem 0; }
 .inside li { margin: 0.35rem 0; }
 .chapters { margin: 0.8rem 0 0; padding-left: 1.2rem; }
 .chapters li { margin: 0.3rem 0; }
-.draft-label {
+.note-label {
   display: inline-block;
   margin-top: 0.45rem;
   font-size: 0.78rem;
@@ -424,4 +424,48 @@ section { padding: 2.4rem 0; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+}
+
+/* All-of-Crete additions */
+.note-label {
+  display: inline-block;
+  margin-top: 0.45rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--olive);
+}
+.bundle-notes { margin: 1rem 0 0.4rem; padding-left: 1.2rem; }
+.bundle-notes li { margin: 0.4rem 0; }
+.inside h3 { margin: 1.1rem 0 0.3rem; }
+.inside h3:first-child { margin-top: 0; }
+.gallery {
+  display: grid;
+  gap: 0.75rem;
+  grid-template-columns: repeat(2, 1fr);
+}
+.gallery figure {
+  margin: 0;
+  overflow: hidden;
+  border-radius: 1rem;
+  background: var(--sand);
+  border: 1px solid var(--line);
+}
+.gallery img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  display: block;
+}
+.gallery figcaption {
+  padding: 0.45rem 0.7rem 0.6rem;
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+@media (min-width: 760px) {
+  .gallery { grid-template-columns: repeat(3, 1fr); }
+  .gallery img { height: 210px; }
+}
+@media (min-width: 980px) {
+  .gallery { grid-template-columns: repeat(4, 1fr); }
 }

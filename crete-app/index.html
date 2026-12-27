@@ -8,7 +8,7 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="apple-mobile-web-app-title" content="Crete Guide" />
-  <meta name="description" content="West Crete companion: map pins, quick guides, offline setup, and a pre-trip checklist." />
+  <meta name="description" content="All-of-Crete companion: 74 map pins across 9 layers, quick guides, offline setup, and a pre-trip checklist." />
   <title>Crete Guide Companion</title>
   <link rel="manifest" href="/crete-app/manifest.webmanifest" />
   <link rel="icon" href="/crete-app/icons/icon.svg" type="image/svg+xml" />
@@ -20,10 +20,10 @@
 <body>
   <div class="gate" id="gate" hidden>
     <div class="gate-card">
-      <p class="kicker">West Crete guide</p>
+      <p class="kicker">All-of-Crete guide</p>
       <h2>Crete Guide Companion</h2>
       <p class="price-lock">Guide price: <strong>$20</strong></p>
-      <p>The $20 bundle includes the Full West Crete &amp; Apokoronas Guide PDF, the 49-Pin Google Maps Pack, and the Bonus West Crete Winery Guide PDF. Buy the guide to unlock this companion, then enter the access code from your purchase.</p>
+      <p>The $20 bundle includes the 11-chapter All-of-Crete Guide PDF, the All-of-Crete Google Maps Pack with 74 pins across 9 layers, and the Bonus Crete Winery Guide PDF. Buy the guide to unlock this companion, then enter the access code from your purchase.</p>
       <div class="store-actions">
         <a class="primary-btn" href="https://payhip.com/b/ujBbG" target="_blank" rel="noopener">Buy — $20</a>
         <a class="ghost-btn" href="https://payhip.com/b/ujBbG" target="_blank" rel="noopener">Unlock</a>
@@ -44,7 +44,7 @@
         <img src="/crete-app/icons/icon.svg" alt="" width="36" height="36" />
         <div>
           <h1>Crete Guide Companion</h1>
-          <p>West Crete · offline-ready</p>
+          <p>All of Crete · offline-ready</p>
         </div>
       </div>
       <nav class="desktop-nav" aria-label="Primary">
@@ -66,9 +66,17 @@
     <main>
       <section class="panel" id="panel-map" data-panel="map">
         <h2>Map &amp; Pins</h2>
-        <p class="lede">49 pins across six layers. Search and filter work offline. Photo pins mark where we stood, not always the entrance or car park.</p>
+        <p class="lede">74 pins across 9 layers, from Chania and Apokoronas to Rethymno, Heraklion, Knossos, east Crete, and the south coast. Search and filter work offline. Photo pins mark where we stood, not always the entrance or car park.</p>
         <div class="offline-note" id="offline-note" hidden>
           <p><strong>You’re offline.</strong> Map tiles need a connection, but the full pin list, notes, and coordinates still work. Use Google Maps or Apple Maps once you have signal, or open a downloaded offline area.</p>
+        </div>
+        <div class="region-strip" aria-label="Photos across Crete">
+          <figure><img src="/crete-app/photos/crete-harbour-aerial.jpg" alt="A Cretan harbour from above." loading="lazy" /><figcaption>Harbours</figcaption></figure>
+          <figure><img src="/crete-app/photos/crete-rethymno-fortezza.jpg" alt="The Fortezza ramparts in Rethymno." loading="lazy" /><figcaption>Rethymno</figcaption></figure>
+          <figure><img src="/crete-app/photos/crete-knossos-ruins.jpg" alt="Ruins at the palace of Knossos." loading="lazy" /><figcaption>Knossos</figcaption></figure>
+          <figure><img src="/crete-app/photos/crete-spinalonga-from-the-water.jpg" alt="Spinalonga from the water." loading="lazy" /><figcaption>Spinalonga</figcaption></figure>
+          <figure><img src="/crete-app/photos/crete-agios-nikolaos-windmill.jpg" alt="A windmill near Agios Nikolaos." loading="lazy" /><figcaption>Agios Nikolaos</figcaption></figure>
+          <figure><img src="/crete-app/photos/crete-dourakis-winery-courtyard.jpg" alt="The courtyard of Dourakis Winery." loading="lazy" /><figcaption>Wineries</figcaption></figure>
         </div>
         <div class="search-row">
           <input id="pin-search" type="search" placeholder="Search pins, places, or notes" autocomplete="off" />
@@ -76,7 +84,7 @@
         <div class="chip-row" id="layer-chips" aria-label="Filter by layer"></div>
         <div class="map-layout">
           <div class="map-wrap">
-            <div id="map" role="application" aria-label="West Crete pin map"></div>
+            <div id="map" role="application" aria-label="All-of-Crete pin map"></div>
           </div>
           <div class="pin-list" id="pin-list"></div>
         </div>
@@ -84,7 +92,7 @@
 
       <section class="panel" id="panel-guides" data-panel="guides" hidden>
         <h2>Quick Guides</h2>
-        <p class="lede">Scannable cards distilled from the west Crete guide.</p>
+        <p class="lede">Scannable cards distilled from the all-of-Crete guide.</p>
         <div class="guide-layout">
           <div class="guide-nav" id="guide-nav"></div>
           <div id="guide-body"></div>

@@ -1,7 +1,7 @@
 {
   "name": "Crete Guide Companion",
   "short_name": "Crete Guide",
-  "description": "Offline-ready west Crete companion: map pins, quick guides, and a pre-trip checklist.",
+  "description": "Offline-ready all-of-Crete companion: map pins, quick guides, and a pre-trip checklist.",
   "start_url": "/crete-app/",
   "scope": "/crete-app/",
   "display": "standalone",
