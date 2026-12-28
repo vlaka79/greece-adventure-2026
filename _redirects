@@ -24,3 +24,22 @@
 /go/boats       https://www.clickandboat.com/us/rentals/country-greece/island-crete  302
 /go/ferries     https://www.ferryscanner.com/en/ferry/?ref=ytzjyzu&utm_source=danielboone1&utm_campaign=Ferryscanner+affiliate+program+EN  302
 /go/esim        https://airalo.tpx.gr/kwZvtiqL  302
+
+# Old Crete web guide URLs moved to the new 9-guide structure
+/crete/driving-in-crete-and-local-tavernas/   /crete/driving-in-crete/        301
+/crete/driving-in-crete-and-local-tavernas    /crete/driving-in-crete/        301
+/crete/where-to-stay-apokoronas-west-crete/   /crete/where-to-stay-chania/    301
+/crete/where-to-stay-apokoronas-west-crete    /crete/where-to-stay-chania/    301
+/crete/best-west-crete-day-trips-scenic-routes/  /crete/west-crete-day-trips/  301
+/crete/best-west-crete-day-trips-scenic-routes   /crete/west-crete-day-trips/  301
+/crete/west-crete-wineries-and-wine-tours/    /crete/west-crete-day-trips/    301
+/crete/west-crete-wineries-and-wine-tours     /crete/west-crete-day-trips/    301
+
+# New Travelpayouts tracked Crete booking redirects (302)
+/go/cars-compare         https://economybookings.tpx.gr/zCw58688  302
+/go/transfers            https://tpx.gr/adCnajgE  302
+/go/heraklion-transfers  https://tpx.gr/lU4sSPrn  302
+/go/chania-transfers     https://tpx.gr/LpwsGYSv  302
+/go/tickets              https://tiqets.tpx.gr/BhJr01kT  302
+/go/knossos-tickets      https://tiqets.tpx.gr/bJdIqnJU  302
+/go/chania-tickets       https://tiqets.tpx.gr/98T6sRSF  302
