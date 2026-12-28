@@ -651,3 +651,112 @@ section { padding: 2.4rem 0; }
   text-decoration: none;
 }
 .card h3 a:hover { color: var(--aegean); }
+
+/* Cover previews, 360 viewer, photo credits */
+.cover-signup {
+  display: grid;
+  gap: 1rem;
+  align-items: center;
+}
+.cover-thumb {
+  width: min(180px, 46vw);
+  height: auto;
+  border-radius: 0.7rem;
+  box-shadow: 0 10px 24px rgba(0,0,0,0.28);
+  justify-self: center;
+}
+.cover-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.8rem;
+}
+.cover-pair figure { margin: 0; }
+.cover-pair img {
+  width: 100%;
+  height: auto;
+  border-radius: 0.8rem;
+  box-shadow: var(--shadow);
+  display: block;
+}
+.cover-pair figcaption {
+  margin-top: 0.4rem;
+  font-size: 0.82rem;
+  color: var(--muted);
+  text-align: center;
+}
+.gallery figcaption .credit {
+  display: inline-block;
+  margin-left: 0.25rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--olive);
+}
+.pano-shell {
+  border-radius: 1.2rem;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: #0e2a33;
+  box-shadow: var(--shadow);
+}
+#chania-pano {
+  position: relative;
+  width: 100%;
+  height: min(62vh, 520px);
+  min-height: 260px;
+  background: #0e2a33;
+}
+#chania-pano .pano-fallback {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.pano-status {
+  position: absolute;
+  left: 50%;
+  bottom: 0.9rem;
+  transform: translateX(-50%);
+  margin: 0;
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  background: rgba(14, 32, 38, 0.78);
+  color: #f6f0e6;
+  font-size: 0.85rem;
+  font-weight: 600;
+  pointer-events: none;
+}
+.pano-status.is-hidden { display: none; }
+.pano-hint {
+  margin: 0.6rem 0 0;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+.credits-list { margin: 0.6rem 0 0; padding-left: 1.2rem; }
+.credits-list li { margin: 0.35rem 0; }
+.photo-pair {
+  display: grid;
+  gap: 0.75rem;
+  margin: 1.5rem 0;
+}
+.photo-pair figure {
+  margin: 0;
+  border-radius: 1rem;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--paper);
+}
+.photo-pair img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  display: block;
+}
+.photo-pair figcaption {
+  padding: 0.5rem 0.85rem;
+  font-size: 0.84rem;
+  color: var(--muted);
+}
+@media (min-width: 700px) {
+  .cover-signup { grid-template-columns: 180px 1fr; }
+  .photo-pair { grid-template-columns: 1fr 1fr; }
+}

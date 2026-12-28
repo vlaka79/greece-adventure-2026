@@ -42,7 +42,7 @@
   "pins": [
     {
       "id": "top-10-2-chania-venetian-harbour",
-      "name": "Top 10 #2: Chania Venetian harbour",
+      "name": "Top 10 #1: Chania Venetian harbour",
       "layer": "chania",
       "layerLabel": "1. Chania",
       "lat": 35.5187,
@@ -52,11 +52,11 @@
       "note": "Harbour sunset spot. Frappés at Neoria, and the lighthouse by day and at night.",
       "accuracy": "Photo location (where the photo was taken), not a surveyed entrance or parking pin",
       "extra": false,
-      "chapter": "Top 10 #2; Ch 5"
+      "chapter": "Top 10 #1; Ch 5"
     },
     {
       "id": "top-10-3-chania-saturday-market-minoos-st",
-      "name": "Top 10 #2: Chania Saturday market (Minoos St)",
+      "name": "Top 10 #1: Chania Saturday market (Minoos St)",
       "layer": "chania",
       "layerLabel": "1. Chania",
       "lat": 35.5135,
@@ -66,7 +66,7 @@
       "note": "Saturday street market (laiki) on Minoos Street. Selling starts at 07:30 and runs until 14:30 from April to September, and until 15:30 from October to March.",
       "accuracy": "Photo location (where the photo was taken), not a surveyed entrance or parking pin",
       "extra": false,
-      "chapter": "Top 10 #2; Ch 5"
+      "chapter": "Top 10 #1; Ch 5"
     },
     {
       "id": "neoria-fish-tavern-harbour-frapps",
@@ -80,7 +80,7 @@
       "note": "Frappés on the harbour, and a harbour lunch.",
       "accuracy": "Photo location (where the photo was taken), not a surveyed entrance or parking pin",
       "extra": false,
-      "chapter": "Ch 5; Top 10 #2"
+      "chapter": "Ch 5; Top 10 #1"
     },
     {
       "id": "la-bodega-harbour",
@@ -192,7 +192,7 @@
       "note": "Photo spot for the lighthouse, not the lighthouse itself.",
       "accuracy": "Viewpoint where the photo was taken",
       "extra": false,
-      "chapter": "Ch 5; Top 10 #2"
+      "chapter": "Ch 5; Top 10 #1"
     },
     {
       "id": "chania-old-town-stay-area",
@@ -210,7 +210,7 @@
     },
     {
       "id": "top-10-1-kafeneio-i-maza-maza-village",
-      "name": "Top 10 #1: Kafeneio i Maza, Maza village",
+      "name": "Top 10 #10: Kafeneio i Maza, Maza village",
       "layer": "apokoronas-villages",
       "layerLabel": "2. Apokoronas villages",
       "lat": 35.358161,
@@ -220,11 +220,11 @@
       "note": "Village kafeneio on the square by the Agios Nikolaos church. No menu, daily pots. Call ahead, since village hours can vary.",
       "accuracy": "OSM cafe point; village centre is ~90 m away (OSM node 2266521682)",
       "extra": false,
-      "chapter": "Top 10 #1; Ch 3; Ch 4"
+      "chapter": "Top 10 #10; Ch 3; Ch 4"
     },
     {
       "id": "top-10-8-douliana-our-apokoronas-base",
-      "name": "Top 10 #6: Douliana (Apokoronas base)",
+      "name": "Top 10 #10: Douliana (Apokoronas base)",
       "layer": "apokoronas-villages",
       "layerLabel": "2. Apokoronas villages",
       "lat": 35.42725,
@@ -234,7 +234,7 @@
       "note": "Our village base in Apokoronas: pool, cats, and sunsets.",
       "accuracy": "Rental/pool photo location",
       "extra": false,
-      "chapter": "Top 10 #6; Ch 3"
+      "chapter": "Top 10 #10; Ch 3"
     },
     {
       "id": "heliostasi-douliana",
@@ -248,11 +248,11 @@
       "note": "Cretan salad, mixed grill, tzatziki, and raki.",
       "accuracy": "Photo location (where the photo was taken), not a surveyed entrance or parking pin",
       "extra": false,
-      "chapter": "Ch 3; Ch 4; Top 10 #8"
+      "chapter": "Ch 3; Ch 4; Top 10 #10"
     },
     {
       "id": "dourakis-winery-alikampos",
-      "name": "Top 10 #5: Dourakis Winery, Alikampos",
+      "name": "Top 10 #8: Dourakis Winery, Alikampos",
       "layer": "apokoronas-villages",
       "layerLabel": "2. Apokoronas villages",
       "lat": 35.349364,
@@ -262,7 +262,7 @@
       "note": "Shaded barrel-table courtyard among the vines in Apokoronas—ideal afternoon tasting stop.",
       "accuracy": "Photo location (where the photo was taken), not a surveyed entrance or parking pin",
       "extra": false,
-      "chapter": "Top 10 #5; Ch 3; Bonus Winery Guide"
+      "chapter": "Top 10 #8; Ch 3; Bonus Winery Guide"
     },
     {
       "id": "kokkino-chorio-taverna-zorbas-photo",
@@ -276,7 +276,7 @@
       "note": "Inland roads through Kokkino Chorio, a Zorba the Greek filming village.",
       "accuracy": "Photo location (where the photo was taken), not a surveyed entrance or parking pin",
       "extra": false,
-      "chapter": "Ch 3; Top 10 #8"
+      "chapter": "Ch 3; Top 10 #10"
     },
     {
       "id": "old-mill-near-drapanos",
@@ -304,7 +304,7 @@
       "note": "Ducks under the trees by the water.",
       "accuracy": "Photo location (where the photo was taken), not a surveyed entrance or parking pin",
       "extra": false,
-      "chapter": "Ch 3; Top 10 #8"
+      "chapter": "Ch 3; Top 10 #10"
     },
     {
       "id": "vamos",
@@ -336,7 +336,7 @@
     },
     {
       "id": "top-10-9-almyrida-beach",
-      "name": "Top 10 #6: Almyrida beach",
+      "name": "Top 10 #10: Almyrida beach",
       "layer": "apokoronas-coast",
       "layerLabel": "3. Apokoronas coast",
       "lat": 35.44965,
@@ -346,7 +346,7 @@
       "note": "Calm bay and a sea turtle in the water. Almyrida in Apokoronas, not Almyros near Agios Nikolaos.",
       "accuracy": "Photo location (where the photo was taken), not a surveyed entrance or parking pin",
       "extra": false,
-      "chapter": "Top 10 #6; Ch 3"
+      "chapter": "Top 10 #10; Ch 3"
     },
     {
       "id": "tsunami-almyrida",
@@ -360,11 +360,11 @@
       "note": "Mythos and pizza under the thatch umbrellas.",
       "accuracy": "Photo location (where the photo was taken), not a surveyed entrance or parking pin",
       "extra": false,
-      "chapter": "Ch 3; Top 10 #9"
+      "chapter": "Ch 3; Top 10 #10"
     },
     {
       "id": "top-10-10-kefalas-rock-swim",
-      "name": "Top 10 #6: Kefalas rock swim",
+      "name": "Top 10 #10: Kefalas rock swim",
       "layer": "apokoronas-coast",
       "layerLabel": "3. Apokoronas coast",
       "lat": 35.425433,
@@ -374,11 +374,11 @@
       "note": "Rock swim with a ladder, and bay cats watching.",
       "accuracy": "Photo location (where the photo was taken), not a surveyed entrance or parking pin",
       "extra": false,
-      "chapter": "Top 10 #6; Ch 3"
+      "chapter": "Top 10 #10; Ch 3"
     },
     {
       "id": "top-10-10-georgioupolis-waterfront-agios-nikolaos-chapel",
-      "name": "Top 10 #6: Georgioupolis waterfront & Agios Nikolaos chapel",
+      "name": "Top 10 #10: Georgioupolis waterfront & Agios Nikolaos chapel",
       "layer": "apokoronas-coast",
       "layerLabel": "3. Apokoronas coast",
       "lat": 35.365703,
@@ -388,11 +388,11 @@
       "note": "Lunch by the sea and the little chapel on the rocks. Pedal boats along the shore.",
       "accuracy": "Photo location (where the photo was taken), not a surveyed entrance or parking pin",
       "extra": false,
-      "chapter": "Top 10 #6; Ch 3"
+      "chapter": "Top 10 #10; Ch 3"
     },
     {
       "id": "top-10-5-paleochora",
-      "name": "Top 10 #4: Paleochora",
+      "name": "Top 10 #7: Paleochora",
       "layer": "southwest",
       "layerLabel": "4. Southwest",
       "lat": 35.23091,
@@ -402,7 +402,7 @@
       "note": "South-west coast base. The pin is our balcony view.",
       "accuracy": "Lodging balcony photo location; lodging not named",
       "extra": false,
-      "chapter": "Top 10 #4; Ch 6"
+      "chapter": "Top 10 #7; Ch 6"
     },
     {
       "id": "romeiko-wine-deli-paleochora",
@@ -430,7 +430,7 @@
       "note": "Gin and tonics by the bay.",
       "accuracy": "Photo location (where the photo was taken), not a surveyed entrance or parking pin",
       "extra": false,
-      "chapter": "Ch 6; Top 10 #5"
+      "chapter": "Ch 6; Top 10 #7"
     },
     {
       "id": "caravella-paleochora",
@@ -444,7 +444,7 @@
       "note": "Calamari and souvlaki, with steam-table trays.",
       "accuracy": "Photo location (where the photo was taken), not a surveyed entrance or parking pin",
       "extra": false,
-      "chapter": "Ch 4; Top 10 #6"
+      "chapter": "Ch 4; Top 10 #7"
     },
     {
       "id": "i-platia-kandanos",
@@ -458,11 +458,11 @@
       "note": "Spicy meatballs for lunch on the drive to Paleochora.",
       "accuracy": "Photo location (where the photo was taken), not a surveyed entrance or parking pin",
       "extra": false,
-      "chapter": "Ch 4; Top 10 #5"
+      "chapter": "Ch 4; Top 10 #7"
     },
     {
       "id": "top-10-6-elafonissi-beach",
-      "name": "Top 10 #4: Elafonissi beach",
+      "name": "Top 10 #2: Elafonissi beach",
       "layer": "southwest",
       "layerLabel": "4. Southwest",
       "lat": 35.26954,
@@ -472,11 +472,11 @@
       "note": "Pink-tinged sand and clear shallows. Check whether the planned coming free timed QR booking is in force before you drive out.",
       "accuracy": "In the shallows; not the car park or entrance",
       "extra": false,
-      "chapter": "Top 10 #4; Ch 6"
+      "chapter": "Top 10 #2; Ch 6"
     },
     {
       "id": "top-10-6-gialiskari-beach",
-      "name": "Top 10 #4: Gialiskari beach",
+      "name": "Top 10 #7: Gialiskari beach",
       "layer": "southwest",
       "layerLabel": "4. Southwest",
       "lat": 35.23658,
@@ -486,11 +486,11 @@
       "note": "Quiet pebble beach. Wade in and watch the small fish.",
       "accuracy": "Photo location (where the photo was taken), not a surveyed entrance or parking pin",
       "extra": false,
-      "chapter": "Top 10 #4; Ch 6"
+      "chapter": "Top 10 #7; Ch 6"
     },
     {
       "id": "top-10-4-agii-theodori-cave-stop-boat-day",
-      "name": "Top 10 #3: Agii Theodori cave stop (boat day)",
+      "name": "Top 10 #9: Agii Theodori cave stop (boat day)",
       "layer": "day-trips",
       "layerLabel": "5. Day trips",
       "lat": 35.5308,
@@ -500,11 +500,11 @@
       "note": "Cave stop on the boat morning, pinned on the water.",
       "accuracy": "On the water by the islands; not a landing or departure point",
       "extra": false,
-      "chapter": "Top 10 #3; Ch 6"
+      "chapter": "Top 10 #9; Ch 6"
     },
     {
       "id": "top-10-7-manousakis-winery-vatolakkos",
-      "name": "Top 10 #5: Manousakis Winery, Vatolakkos",
+      "name": "Top 10 #8: Manousakis Winery, Vatolakkos",
       "layer": "day-trips",
       "layerLabel": "5. Day trips",
       "lat": 35.44954,
@@ -514,7 +514,7 @@
       "note": "Winery stop with a tour and tasting. Tours by booking Monday to Saturday, closed Sundays; by appointment only from mid-November to April.",
       "accuracy": "Photo location (where the photo was taken), not a surveyed entrance or parking pin",
       "extra": false,
-      "chapter": "Top 10 #5; Ch 6; Bonus Winery Guide"
+      "chapter": "Top 10 #8; Ch 6; Bonus Winery Guide"
     },
     {
       "id": "goats-on-the-road-selino-drive",
@@ -542,7 +542,7 @@
       "note": "Historic covered market hall, recently reopened after a long restoration. Check current shop hours when you visit.",
       "accuracy": "OSM building centre",
       "extra": true,
-      "chapter": "Ch 5; Top 10 #3"
+      "chapter": "Ch 5; Top 10 #1"
     },
     {
       "id": "koum-kapi-beach",
@@ -728,7 +728,7 @@
     },
     {
       "id": "top-10-7-rethymno-fortezza",
-      "name": "Top 10 #7: Rethymno Fortezza",
+      "name": "Top 10 #5: Rethymno Fortezza",
       "layer": "rethymno-central-crete",
       "layerLabel": "7. Rethymno & Central Crete",
       "lat": 35.3724,
@@ -738,7 +738,7 @@
       "note": "16th-century star-shaped Venetian fortress overlooking Old Town and the sea. €5 entry; walk the ramparts early before midday heat.",
       "accuracy": "Verified landmark coordinates",
       "extra": true,
-      "chapter": "Top 10 #7; Ch 7"
+      "chapter": "Top 10 #5; Ch 7"
     },
     {
       "id": "rethymno-old-town-venetian-harbour",
@@ -812,7 +812,7 @@
     },
     {
       "id": "top-10-8-koules-fortress-heraklion",
-      "name": "Top 10 #8: Koules Fortress (Heraklion)",
+      "name": "Top 10 #6: Koules Fortress (Heraklion)",
       "layer": "heraklion-knossos",
       "layerLabel": "8. Heraklion & Knossos",
       "lat": 35.3446,
@@ -822,11 +822,11 @@
       "note": "16th-century Venetian sea fortress guarding Heraklion's old harbour. €10 entry, closed Tuesdays; vaulted rooms and harbour ramparts.",
       "accuracy": "Verified landmark coordinates",
       "extra": true,
-      "chapter": "Top 10 #8; Ch 7"
+      "chapter": "Top 10 #6; Ch 7"
     },
     {
       "id": "top-10-8-heraklion-archaeological-museum",
-      "name": "Top 10 #8: Heraklion Archaeological Museum",
+      "name": "Top 10 #6: Heraklion Archaeological Museum",
       "layer": "heraklion-knossos",
       "layerLabel": "8. Heraklion & Knossos",
       "lat": 35.3391,
@@ -836,11 +836,11 @@
       "note": "Original Minoan frescoes from Knossos, Snake Goddesses, and Phaistos Disc. €20 separate ticket; allow at least two hours.",
       "accuracy": "Verified museum coordinates",
       "extra": true,
-      "chapter": "Top 10 #8; Ch 7"
+      "chapter": "Top 10 #6; Ch 7"
     },
     {
       "id": "top-10-9-palace-of-knossos",
-      "name": "Top 10 #9: Palace of Knossos",
+      "name": "Top 10 #3: Palace of Knossos",
       "layer": "heraklion-knossos",
       "layerLabel": "8. Heraklion & Knossos",
       "lat": 35.2979,
@@ -850,7 +850,7 @@
       "note": "Iconic Minoan palace 5 km southeast of Heraklion (City Bus Line 2 or free parking). €20 timed e-ticket via hhticket.gr; book 08:00–08:30.",
       "accuracy": "Verified archaeological site coordinates",
       "extra": true,
-      "chapter": "Top 10 #9; Ch 7"
+      "chapter": "Top 10 #3; Ch 7"
     },
     {
       "id": "peskesi-heraklion",
@@ -966,7 +966,7 @@
     },
     {
       "id": "top-10-10-elounda-harbour-old-stone-bridge",
-      "name": "Top 10 #10: Elounda Harbour & Old Stone Bridge",
+      "name": "Top 10 #4: Elounda Harbour & Old Stone Bridge",
       "layer": "east-crete-lasithi-south-coast",
       "layerLabel": "9. East Crete, Lasithi & South Coast",
       "lat": 35.2627,
@@ -976,7 +976,7 @@
       "note": "Calm turquoise Mirabello Bay town with a walkable harbourfront, sunken ancient Olous causeway, and Spinalonga boat departures.",
       "accuracy": "Verified town harbour coordinates",
       "extra": true,
-      "chapter": "Top 10 #10; Ch 8"
+      "chapter": "Top 10 #4; Ch 8"
     },
     {
       "id": "rakomelo-elounda",
@@ -1008,7 +1008,7 @@
     },
     {
       "id": "top-10-10-spinalonga-island",
-      "name": "Top 10 #10: Spinalonga Island",
+      "name": "Top 10 #4: Spinalonga Island",
       "layer": "east-crete-lasithi-south-coast",
       "layerLabel": "9. East Crete, Lasithi & South Coast",
       "lat": 35.2974,
@@ -1018,7 +1018,7 @@
       "note": "Venetian island fortress and former leper colony. Boats from Plaka (5–10 min) or Elounda (15 min); €20 site entry separate from boat.",
       "accuracy": "Verified island landmark coordinates",
       "extra": true,
-      "chapter": "Top 10 #10; Ch 8"
+      "chapter": "Top 10 #4; Ch 8"
     },
     {
       "id": "plaka-taverna-giorgos-giavannis",
@@ -1036,7 +1036,7 @@
     },
     {
       "id": "top-10-10-agios-nikolaos-lake-voulismeni",
-      "name": "Top 10 #10: Agios Nikolaos & Lake Voulismeni",
+      "name": "Top 10 #4: Agios Nikolaos & Lake Voulismeni",
       "layer": "east-crete-lasithi-south-coast",
       "layerLabel": "9. East Crete, Lasithi & South Coast",
       "lat": 35.1904,
@@ -1046,7 +1046,7 @@
       "note": "Cliff-ringed saltwater lagoon in the heart of Agios Nikolaos, plus traditional hillside windmills overlooking Mirabello Bay.",
       "accuracy": "Verified landmark coordinates",
       "extra": true,
-      "chapter": "Top 10 #10; Ch 8"
+      "chapter": "Top 10 #4; Ch 8"
     },
     {
       "id": "myrtos-beach-village-south-coast",
