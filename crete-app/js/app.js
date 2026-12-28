@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  var ACCESS_CODE = "CRETE2027";
+  var ACCESS_CODE = "CRETE-REVQW7";
   var UNLOCK_KEY = "crete-companion-unlocked";
   var INSTALL_KEY = "crete-companion-a2hs-dismissed";
   var CHECK_KEY = "crete-companion-checklist";
@@ -113,7 +113,7 @@
         showApp();
         bootApp();
       } else {
-        $("gate-error").textContent = "That code did not match. Check the preview code and try again.";
+        $("gate-error").textContent = "That code did not match. Check the code in your All-of-Crete Guide and try again.";
       }
     });
     return false;
