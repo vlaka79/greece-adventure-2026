@@ -43,3 +43,10 @@
 /go/tickets              https://tiqets.tpx.gr/BhJr01kT  302
 /go/knossos-tickets      https://tiqets.tpx.gr/bJdIqnJU  302
 /go/chania-tickets       https://tiqets.tpx.gr/98T6sRSF  302
+
+# City Trip.com stays and AirHelp flight compensation (302)
+/go/chania-stays  https://www.trip.com/hotels/list?city=5052&display=Chania&optionId=5052&optionType=City&optionName=Chania&Allianceid=11870216&SID=339264031&trip_sub1=&trip_sub3=D22820226  302
+/go/rethymno-stays  https://www.trip.com/hotels/list?city=42245&display=Rethymno&optionId=42245&optionType=City&optionName=Rethymno&Allianceid=11870216&SID=339264031&trip_sub1=&trip_sub3=D22820254  302
+/go/heraklion-stays  https://www.trip.com/hotels/list?city=6890&display=Heraklion&optionId=6890&optionType=City&optionName=Heraklion&Allianceid=11870216&SID=339264031&trip_sub1=&trip_sub3=D22820275  302
+/go/elounda-stays  https://www.trip.com/hotels/list?city=42476&display=Elounda&optionId=42476&optionType=City&optionName=Elounda&Allianceid=11870216&SID=339264031&trip_sub1=&trip_sub3=D22820289  302
+/go/flight-compensation  https://www.airhelp.com/en-int/?utm_medium=affiliate&utm_source=pap&utm_campaign=aff-djbooneadventures&utm_content=&a_aid=djbooneadventures&a_bid=7f1ca9fa  302
