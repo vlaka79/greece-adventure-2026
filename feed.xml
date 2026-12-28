@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>DJ Boone Adventures · Free Crete Guides</title>
+    <link>https://djbooneadventures.com/</link>
+    <description>A couple’s practical guide to all of Crete: Chania, Apokoronas, Rethymno, Heraklion, Knossos, and Elounda. Start with our free 13-page Top 10 Crete Sample.</description>
+    <language>en</language>
+    <lastBuildDate>Mon, 28 Dec 2026 15:00:00 +0900</lastBuildDate>
+    <atom:link href="https://djbooneadventures.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Driving in Crete</title>
+      <link>https://djbooneadventures.com/crete/driving-in-crete/</link>
+      <guid isPermaLink="true">https://djbooneadventures.com/crete/driving-in-crete/</guid>
+      <description>A couple’s guide to driving in Crete: Chania and Heraklion airport pickups, speed limits, mountain roads, parking in the towns, fuel, and car rental tips.</description>
+    </item>
+    <item>
+      <title>Crete Tavernas &amp; Local Food</title>
+      <link>https://djbooneadventures.com/crete/crete-tavernas-and-food/</link>
+      <guid isPermaLink="true">https://djbooneadventures.com/crete/crete-tavernas-and-food/</guid>
+      <description>How Cretan tavernas and kafeneia work, from no-menu village kitchens like Kafeneio i Maza to favorite meals in Chania, Paleochora, Heraklion, and Elounda.</description>
+    </item>
+    <item>
+      <title>Where to Stay in Chania</title>
+      <link>https://djbooneadventures.com/crete/where-to-stay-chania/</link>
+      <guid isPermaLink="true">https://djbooneadventures.com/crete/where-to-stay-chania/</guid>
+      <description>Where to stay in Chania for couples: Venetian Old Town townhouses, Koum Kapi and Nea Chora, harbour, parking, airport transfers, and Apokoronas villages.</description>
+    </item>
+    <item>
+      <title>Where to Stay in Rethymno</title>
+      <link>https://djbooneadventures.com/crete/where-to-stay-rethymno/</link>
+      <guid isPermaLink="true">https://djbooneadventures.com/crete/where-to-stay-rethymno/</guid>
+      <description>Where to stay in Rethymno for couples: the Venetian Old Town, harbour and Fortezza, beachfront strip, and Platanias, with prices, parking, and day trips.</description>
+    </item>
+    <item>
+      <title>Where to Stay in Heraklion</title>
+      <link>https://djbooneadventures.com/crete/where-to-stay-heraklion/</link>
+      <guid isPermaLink="true">https://djbooneadventures.com/crete/where-to-stay-heraklion/</guid>
+      <description>Where to stay in Heraklion for couples: Lions Square and Old Town, the Koules waterfront, Ammoudara and Agia Pelagia beaches, and Archanes wine village.</description>
+    </item>
+    <item>
+      <title>Where to Stay in Elounda</title>
+      <link>https://djbooneadventures.com/crete/where-to-stay-elounda/</link>
+      <guid isPermaLink="true">https://djbooneadventures.com/crete/where-to-stay-elounda/</guid>
+      <description>Where to stay in Elounda for couples: village and harbour, Plaka opposite Spinalonga, the peninsula resorts, and Agios Nikolaos, with prices and parking.</description>
+    </item>
+    <item>
+      <title>West Crete Day Trips</title>
+      <link>https://djbooneadventures.com/crete/west-crete-day-trips/</link>
+      <guid isPermaLink="true">https://djbooneadventures.com/crete/west-crete-day-trips/</guid>
+      <description>West Crete day trips for couples: Agii Theodori boat mornings, Paleochora, Elafonissi, Apokoronas villages, Kafeneio i Maza, wineries, Balos, Falassarna.</description>
+    </item>
+    <item>
+      <title>Central Crete Day Trips</title>
+      <link>https://djbooneadventures.com/crete/central-crete-day-trips/</link>
+      <guid isPermaLink="true">https://djbooneadventures.com/crete/central-crete-day-trips/</guid>
+      <description>Central Crete day trips for couples: Rethymno and the Fortezza, Knossos, the Heraklion Museum, Koules Fortress, Malia, Arkadi, and Archanes wine country.</description>
+    </item>
+    <item>
+      <title>East Crete Day Trips</title>
+      <link>https://djbooneadventures.com/crete/east-crete-day-trips/</link>
+      <guid isPermaLink="true">https://djbooneadventures.com/crete/east-crete-day-trips/</guid>
+      <description>East Crete day trips for couples: Elounda and Mirabello Bay, Spinalonga boats from Plaka, Agios Nikolaos, Ierapetra, the Lassithi Plateau, Sitia, and Vai.</description>
+    </item>
+  </channel>
+</rss>

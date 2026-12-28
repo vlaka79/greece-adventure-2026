@@ -90,3 +90,9 @@
 
 /photos/*
   X-Robots-Tag: noindex, nofollow
+
+/photos/
+  X-Robots-Tag: index, follow
+
+/photos/index.html
+  X-Robots-Tag: index, follow
